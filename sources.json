@@ -1,0 +1,78 @@
+{
+  "Media": [
+    "https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list",
+    "rules/YouTube.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list",
+    "rules/Netflix.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/disney.conf",
+    "rules/Disney.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/HBO.list",
+    "rules/HBO.list"
+  ],
+  "Spotify": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Spotify.list",
+    "rules/Spotify.list"
+  ],
+  "Proxy": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Telegram.list",
+    "rules/Telegram.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/paypal.conf",
+    "rules/PayPal.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list",
+    "rules/Twitter.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Facebook.list",
+    "rules/Facebook.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Amazon.list",
+    "rules/Amazon.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sony.list",
+    "rules/Sony.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Nintendo.list",
+    "rules/Nintendo.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Epic.list",
+    "rules/Epic.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list",
+    "rules/SteamCN.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Steam.list",
+    "rules/Steam.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/category-games.conf",
+    "rules/Game.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/github.conf",
+    "rules/GitHub.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
+    "rules/Microsoft.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+    "rules/Google.list"
+  ],
+  "Direct": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list",
+    "rules/Apple.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/bilibili.conf",
+    "rules/BiliBili.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list",
+    "rules/NetEaseMusic.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Baidu.list",
+    "rules/Baidu.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/douban.conf",
+    "https://raw.githubusercontent.com/LceAn/proxy-filter-rules/main/rules/WeChat.list no-resolve",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sina.list",
+    "rules/Sina.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/zhihu.conf",
+    "rules/Zhihu.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/xiaohongshu.conf",
+    "rules/XiaoHongShu.list",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/douyin.conf",
+    "rules/DouYin.list"
+  ],
+  "Global": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TikTok.list",
+    "rules/TikTok.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/proxy.txt"
+  ],
+  "ChinaLAN": [
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/private.conf",
+    "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geoip/surge/private.conf no-resolve",
+    "rules/Lan.list"
+  ]
+}
