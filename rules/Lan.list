@@ -1,0 +1,6 @@
+# Lan | blackmatrix7/ios_rule_script | GPL-2.0 | filtered 2026-12-30
+DOMAIN-SUFFIX,acl4.ssr
+DOMAIN-SUFFIX,p.to
+DOMAIN-SUFFIX,routerlogin.com
+DOMAIN-SUFFIX,tplogin.cn
+DOMAIN-SUFFIX,wifi.cmcc

@@ -1,0 +1,5 @@
+# PayPal | blackmatrix7/ios_rule_script | GPL-2.0 | filtered 2026-12-30
+DOMAIN-SUFFIX,paypal-mktg.com
+DOMAIN-SUFFIX,venmo.s3.amazonaws.com
+DOMAIN-KEYWORD,paypal
+USER-AGENT,PayPal*

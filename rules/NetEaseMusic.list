@@ -1,0 +1,10 @@
+# NetEaseMusic | blackmatrix7/ios_rule_script | GPL-2.0 | filtered 2026-12-30
+DOMAIN,netease.ugcvideoss.ourdvs.com
+DOMAIN-SUFFIX,music.126.com
+DOMAIN-SUFFIX,music.126.net
+DOMAIN-SUFFIX,yun-app.net
+USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*
+USER-AGENT,NeteaseMusic*
+IP-CIDR,115.236.112.0/20,no-resolve
+IP-CIDR,223.252.192.0/19,no-resolve
+IP-CIDR,59.111.128.0/17,no-resolve
